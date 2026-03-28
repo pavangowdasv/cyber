@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "East US"
+    },
+    "resourceGroupName": {
+      "value": "fullstack-rg"
+    },
+    "appServicePlanName": {
+      "value": "fullstack-asp"
+    },
+    "backendAppName": {
+      "value": "fullstack-backend"
+    },
+    "frontendAppName": {
+      "value": "fullstack-frontend"
+    },
+    "repositoryUrl": {
+      "value": "https://github.com/yourusername/yourrepo"
+    },
+    "branch": {
+      "value": "main"
+    },
+    "appLocation": {
+      "value": "/client"
+    },
+    "apiLocation": {
+      "value": ""
+    },
+    "outputLocation": {
+      "value": "/build"
+    }
+  }
+}
